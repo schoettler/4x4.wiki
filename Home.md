@@ -1,7 +1,7 @@
 
   # Highlights
 
-  ## 1. [Rangle embedded leadership at Banque Nationale!](#rangle-embedded-leadership-at-banque-nationale) 
+  ### 1. [Rangle embedded leadership at Banque Nationale!](#rangle-embedded-leadership-at-banque-nationale) 
 
 
 
