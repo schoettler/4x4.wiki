@@ -34,6 +34,14 @@ _Section edited by [[Carina Neves]]._
 
   Help me in welcoming five new faces to Rangle, all of whom will be starting Tuesday.  Say hello to **Adam Rafeek, Juan Bonfante and Kyle Truong** all joining as Developers.  Juan will be be here for one day then heading back home to the US where he will be working.  We have **Preety Sharma** starting as Scrum Master and **Lindsay Hudson** who will be joining the marketing team for a couple of months to help out with upcoming events.  Pictures and personal pages to come shortly!  This will actually be Adam’s *third* first day at Rangle.io (co-op FTW!)  :) He’s from Trinidad and Tobago, and came to Canada to study Computer Science and economics. His latest in a long string of hobbies is learning how to effectively day trade forex pairs / stocks .  Preety is a huge Toronto sports fan and spends a lot of time watching and playing sports. In high school, she played ice hockey with a Canadian Olympic gold medalist. She also loves to travel. She’s seen most of the Americas, Europe, and parts of Asia and is hoping to conquer Australia soon!  Lindsay has worked on several large tech events within the last five years and was working at Zipcar as a digital marketing coordinator.    
 
+  ## Test 1.
+
+  Highlighted test post
+
+Where does it come from?
+Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
+
+The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.
 
 
 # We're Hiring 
@@ -203,18 +211,14 @@ _Section edited by [[Gillian Lee]]._
 _Section edited by [[Yuri Takhteyev]]._
 
 
-
-  ## Test 1.
-
-  Highlighted test post
-
-
-
   ## Test 2.
 
   Highlighted test post 2
 
+Where does it come from?
+Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
 
+The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.
 
   ## Test 3.
 
