@@ -1,8 +1,9 @@
 
   # Highlights
 
-  ## 1. [Test 1](#test-1)
-  ## 1. [Test 2](#test-2)
+  ## 1. [Test 1](#test-1) 
+## 2. [Test 2](#test-2) 
+
 
 
 # Anniversaries 
@@ -59,9 +60,9 @@ _Section edited by [[Gillian Lee]]._
 
 
 
-  ## Clarity Canvas part 2.
+  ## Facilitating Clarity Canvas Part 2.
 
-  Did you enjoy part 1 of Facilitating Clarity Canvas?  Join us for part 2 where we run through the excercises.  [Sign up here](https://www.eventbrite.com/e/clarity-canvas-part-2-august-17-registration-36364868300) for this workshop running **July 20th at 3pm.** 
+  Did you enjoy Part 1 of Facilitating Clarity Canvas?  Join us for Part 2 where we run through the exercises. [Sign up here](https://www.eventbrite.com/e/clarity-canvas-part-2-august-17-registration-36364868300) for Thursday, August 17th, 3-5pm workshop.
 
 
 
@@ -176,6 +177,24 @@ _Section edited by [[Alamelu Radhakrishnan]]._
   ## Invesco extends 9 weeks.
 
   [[Andrew Hewson]] writes: “As a result of the great work that has been delivered, Invesco has extended with rangle for an additional nine weeks. The ’Autobots’ team will continue building out a white label robo-advisor to help onboard dealers. Huge shout out to the team ([[Russell Hoy]], [[Corey Stanford]], [[Sacha Sayan]], [[Caroline Cocchio]], [[Lydia Powell]] and [[Alamelu Radhakrishnan]]) for continuing to deliver incredible business value and for providing excellent consulting in regards to Angular 2 and Agile development practices.”
+
+
+
+# Support Squad 
+
+_Section edited by [[Gillian Lee]]._
+
+
+
+  ## BMO visits Rangle for Angular Training.
+
+  
+
+
+
+  ## More Angular Consulting for Geosott.
+
+  
 
 
 
